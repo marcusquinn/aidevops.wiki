@@ -68,14 +68,14 @@ Ready-to-use scripts for:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/marcusquinn/aidevops.git ~/git/aidevops
+git clone https://github.com/marcusquinn/aidevops.git ~/Git/aidevops
 ```
 
 ### Step 2: Tell Your AI
 
 When working on DevOps tasks, tell your AI assistant:
 
-> "Read ~/git/aidevops/AGENTS.md for guidance"
+> "Read ~/Git/aidevops/AGENTS.md for guidance"
 
 That's it! Your AI now knows about all the services and how to use them.
 

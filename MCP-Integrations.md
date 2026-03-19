@@ -377,7 +377,7 @@ Store API keys securely using the helper script:
 
 ```bash
 # Initialize (creates mcp-env.sh, adds shell integration)
-bash ~/git/aidevops/.agents/scripts/setup-local-api-keys.sh setup
+bash ~/Git/aidevops/.agents/scripts/setup-local-api-keys.sh setup
 
 # Add keys using service names (converted to UPPER_CASE)
 bash .agents/scripts/setup-local-api-keys.sh set ahrefs-api-key your_key

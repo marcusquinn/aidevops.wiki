@@ -31,13 +31,13 @@ Everything AI assistants need lives in `.agents/`. This page explains the struct
 
 ```bash
 # List all available scripts
-ls ~/git/aidevops/.agents/scripts/
+ls ~/Git/aidevops/.agents/scripts/
 
 # Get help for any script
-bash ~/git/aidevops/.agents/scripts/hostinger-helper.sh help
+bash ~/Git/aidevops/.agents/scripts/hostinger-helper.sh help
 
 # Common pattern: service helper with command
-bash ~/git/aidevops/.agents/scripts/[service]-helper.sh [command] [account] [target]
+bash ~/Git/aidevops/.agents/scripts/[service]-helper.sh [command] [account] [target]
 ```text
 
 ### Key Scripts

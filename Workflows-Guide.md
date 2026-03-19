@@ -143,21 +143,21 @@ Following consistent workflows:
 
 ```bash
 # Get all quality feedback for current PR
-bash ~/git/aidevops/.agents/scripts/quality-feedback-helper.sh status --pr NUMBER
+bash ~/Git/aidevops/.agents/scripts/quality-feedback-helper.sh status --pr NUMBER
 ```
 
 ### Run Local Linting
 
 ```bash
 # Run local quality checks (fast, offline)
-bash ~/git/aidevops/.agents/scripts/linters-local.sh
+bash ~/Git/aidevops/.agents/scripts/linters-local.sh
 ```
 
 ### Monitor CI/CD
 
 ```bash
 # Watch for check completion
-bash ~/git/aidevops/.agents/scripts/quality-feedback-helper.sh watch --pr NUMBER
+bash ~/Git/aidevops/.agents/scripts/quality-feedback-helper.sh watch --pr NUMBER
 ```
 
 ## Related Pages
