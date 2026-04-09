@@ -1,3 +1,6 @@
+<!-- SPDX-License-Identifier: MIT -->
+<!-- SPDX-FileCopyrightText: 2025-2026 Marcus Quinn -->
+
 # Understanding AGENTS.md
 
 `AGENTS.md` is the **single source of truth** for AI assistant behavior in this framework. This page explains how it works and why it's designed this way.
@@ -104,9 +107,9 @@ Before creating files, the AI checks:
 
 | Location | Purpose | Content |
 |----------|---------|---------|
-| `~/Git/aidevops/AGENTS.md` | **Authoritative** | Complete instructions |
+| `~/git/aidevops/AGENTS.md` | **Authoritative** | Complete instructions |
 | `~/AGENTS.md` | Template | Reference to authoritative file |
-| `~/Git/AGENTS.md` | Template | Reference to authoritative file |
+| `~/git/AGENTS.md` | Template | Reference to authoritative file |
 
 **Templates are minimal** to prevent conflicting instructions and security issues.
 
@@ -114,7 +117,7 @@ Before creating files, the AI checks:
 
 When making changes:
 
-1. **Only edit the authoritative file** at `~/Git/aidevops/AGENTS.md`
+1. **Only edit the authoritative file** at `~/git/aidevops/AGENTS.md`
 2. **Never add detailed instructions** to template files
 3. **Update AI-CONTEXT blocks** when changing referenced content
 4. **Test with an AI assistant** to verify behavior

@@ -1,3 +1,6 @@
+<!-- SPDX-License-Identifier: MIT -->
+<!-- SPDX-FileCopyrightText: 2025-2026 Marcus Quinn -->
+
 # Workflows Guide
 
 The `.agents/workflows/` directory contains process guides for common development tasks. These workflows help AI assistants (and humans) follow consistent, high-quality practices.
@@ -143,21 +146,21 @@ Following consistent workflows:
 
 ```bash
 # Get all quality feedback for current PR
-bash ~/Git/aidevops/.agents/scripts/quality-feedback-helper.sh status --pr NUMBER
+bash ~/git/aidevops/.agents/scripts/quality-feedback-helper.sh status --pr NUMBER
 ```
 
 ### Run Local Linting
 
 ```bash
 # Run local quality checks (fast, offline)
-bash ~/Git/aidevops/.agents/scripts/linters-local.sh
+bash ~/git/aidevops/.agents/scripts/linters-local.sh
 ```
 
 ### Monitor CI/CD
 
 ```bash
 # Watch for check completion
-bash ~/Git/aidevops/.agents/scripts/quality-feedback-helper.sh watch --pr NUMBER
+bash ~/git/aidevops/.agents/scripts/quality-feedback-helper.sh watch --pr NUMBER
 ```
 
 ## Related Pages

@@ -1,3 +1,6 @@
+<!-- SPDX-License-Identifier: MIT -->
+<!-- SPDX-FileCopyrightText: 2025-2026 Marcus Quinn -->
+
 # The .agents Directory
 
 Everything AI assistants need lives in `.agents/`. This page explains the structure and how to use it.
@@ -31,13 +34,13 @@ Everything AI assistants need lives in `.agents/`. This page explains the struct
 
 ```bash
 # List all available scripts
-ls ~/Git/aidevops/.agents/scripts/
+ls ~/git/aidevops/.agents/scripts/
 
 # Get help for any script
-bash ~/Git/aidevops/.agents/scripts/hostinger-helper.sh help
+bash ~/git/aidevops/.agents/scripts/hostinger-helper.sh help
 
 # Common pattern: service helper with command
-bash ~/Git/aidevops/.agents/scripts/[service]-helper.sh [command] [account] [target]
+bash ~/git/aidevops/.agents/scripts/[service]-helper.sh [command] [account] [target]
 ```text
 
 ### Key Scripts

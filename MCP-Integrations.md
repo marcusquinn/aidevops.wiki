@@ -1,3 +1,6 @@
+<!-- SPDX-License-Identifier: MIT -->
+<!-- SPDX-FileCopyrightText: 2025-2026 Marcus Quinn -->
+
 # MCP Integrations
 
 Complete guide to Model Context Protocol (MCP) integrations in the AI DevOps Framework.
@@ -377,7 +380,7 @@ Store API keys securely using the helper script:
 
 ```bash
 # Initialize (creates mcp-env.sh, adds shell integration)
-bash ~/Git/aidevops/.agents/scripts/setup-local-api-keys.sh setup
+bash ~/git/aidevops/.agents/scripts/setup-local-api-keys.sh setup
 
 # Add keys using service names (converted to UPPER_CASE)
 bash .agents/scripts/setup-local-api-keys.sh set ahrefs-api-key your_key
